@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:54:00.856Z",
+ "atualizado": "2026-12-22T11:41:41.869Z",
  "marker": "779053",
  "meses": [
   "2026-12",
@@ -22,28 +22,28 @@
    "city": "Rio de Janeiro",
    "lat": -22.81,
    "lon": -43.25,
-   "ofertas": 161
+   "ofertas": 154
   },
   {
    "iata": "BSB",
    "city": "Brasília",
    "lat": -15.87,
    "lon": -47.92,
-   "ofertas": 66
+   "ofertas": 71
   },
   {
    "iata": "CNF",
    "city": "Belo Horizonte",
    "lat": -19.62,
    "lon": -43.97,
-   "ofertas": 45
+   "ofertas": 46
   },
   {
    "iata": "CWB",
    "city": "Curitiba",
    "lat": -25.53,
    "lon": -49.17,
-   "ofertas": 49
+   "ofertas": 47
   },
   {
    "iata": "POA",
@@ -57,21 +57,21 @@
    "city": "Salvador",
    "lat": -12.91,
    "lon": -38.33,
-   "ofertas": 37
+   "ofertas": 34
   },
   {
    "iata": "REC",
    "city": "Recife",
    "lat": -8.13,
    "lon": -34.92,
-   "ofertas": 39
+   "ofertas": 31
   },
   {
    "iata": "FOR",
    "city": "Fortaleza",
    "lat": -3.78,
    "lon": -38.53,
-   "ofertas": 57
+   "ofertas": 59
   },
   {
    "iata": "BEL",
@@ -85,35 +85,35 @@
    "city": "Manaus",
    "lat": -3.04,
    "lon": -60.05,
-   "ofertas": 19
+   "ofertas": 16
   },
   {
    "iata": "VCP",
    "city": "Campinas",
    "lat": -23.01,
    "lon": -47.13,
-   "ofertas": 311
+   "ofertas": 293
   },
   {
    "iata": "NAT",
    "city": "Natal",
    "lat": -5.77,
    "lon": -35.37,
-   "ofertas": 10
+   "ofertas": 8
   },
   {
    "iata": "MCZ",
    "city": "Maceió",
    "lat": -9.51,
    "lon": -35.79,
-   "ofertas": 8
+   "ofertas": 7
   },
   {
    "iata": "VIX",
    "city": "Vitória",
    "lat": -20.26,
    "lon": -40.29,
-   "ofertas": 20
+   "ofertas": 21
   },
   {
    "iata": "FLN",
@@ -127,105 +127,105 @@
    "city": "Buenos Aires",
    "lat": -34.82,
    "lon": -58.54,
-   "ofertas": 277
+   "ofertas": 266
   },
   {
    "iata": "SCL",
    "city": "Santiago",
    "lat": -33.39,
    "lon": -70.79,
-   "ofertas": 95
+   "ofertas": 93
   },
   {
    "iata": "LIM",
    "city": "Lima",
    "lat": -12.02,
    "lon": -77.11,
-   "ofertas": 102
+   "ofertas": 94
   },
   {
    "iata": "BOG",
    "city": "Bogotá",
    "lat": 4.7,
    "lon": -74.15,
-   "ofertas": 120
+   "ofertas": 119
   },
   {
    "iata": "MVD",
    "city": "Montevidéu",
    "lat": -34.84,
    "lon": -56.03,
-   "ofertas": 74
+   "ofertas": 81
   },
   {
    "iata": "MEX",
    "city": "Cidade do México",
    "lat": 19.44,
    "lon": -99.07,
-   "ofertas": 152
+   "ofertas": 147
   },
   {
    "iata": "LIS",
    "city": "Lisboa",
    "lat": 38.77,
    "lon": -9.13,
-   "ofertas": 424
+   "ofertas": 420
   },
   {
    "iata": "OPO",
    "city": "Porto",
    "lat": 41.24,
    "lon": -8.68,
-   "ofertas": 262
+   "ofertas": 244
   },
   {
    "iata": "MAD",
    "city": "Madri",
    "lat": 40.49,
    "lon": -3.57,
-   "ofertas": 529
+   "ofertas": 535
   },
   {
    "iata": "BCN",
    "city": "Barcelona",
    "lat": 41.3,
    "lon": 2.08,
-   "ofertas": 526
+   "ofertas": 523
   },
   {
    "iata": "CDG",
    "city": "Paris",
    "lat": 49.01,
    "lon": 2.55,
-   "ofertas": 681
+   "ofertas": 676
   },
   {
    "iata": "LON",
    "city": "Londres",
    "lat": 51.47,
    "lon": -0.45,
-   "ofertas": 667
+   "ofertas": 657
   },
   {
    "iata": "FCO",
    "city": "Roma",
    "lat": 41.8,
    "lon": 12.25,
-   "ofertas": 469
+   "ofertas": 479
   },
   {
    "iata": "MIL",
    "city": "Milão",
    "lat": 45.63,
    "lon": 8.72,
-   "ofertas": 566
+   "ofertas": 551
   },
   {
    "iata": "FRA",
    "city": "Frankfurt",
    "lat": 50.04,
    "lon": 8.56,
-   "ofertas": 549
+   "ofertas": 545
   },
   {
    "iata": "AMS",
@@ -239,7 +239,7 @@
    "city": "Bruxelas",
    "lat": 50.9,
    "lon": 4.48,
-   "ofertas": 425
+   "ofertas": 430
   },
   {
    "iata": "ZRH",
@@ -253,49 +253,49 @@
    "city": "Viena",
    "lat": 48.11,
    "lon": 16.57,
-   "ofertas": 504
+   "ofertas": 501
   },
   {
    "iata": "DUB",
    "city": "Dublin",
    "lat": 53.43,
    "lon": -6.25,
-   "ofertas": 290
+   "ofertas": 294
   },
   {
    "iata": "NYC",
    "city": "Nova York",
    "lat": 40.64,
    "lon": -73.78,
-   "ofertas": 387
+   "ofertas": 376
   },
   {
    "iata": "MIA",
    "city": "Miami",
    "lat": 25.79,
    "lon": -80.29,
-   "ofertas": 232
+   "ofertas": 214
   },
   {
    "iata": "YYZ",
    "city": "Toronto",
    "lat": 43.68,
    "lon": -79.63,
-   "ofertas": 290
+   "ofertas": 287
   },
   {
    "iata": "LAD",
    "city": "Luanda",
    "lat": -8.86,
    "lon": 13.23,
-   "ofertas": 46
+   "ofertas": 45
   },
   {
    "iata": "MPM",
    "city": "Maputo",
    "lat": -25.92,
    "lon": 32.57,
-   "ofertas": 19
+   "ofertas": 21
   }
  ]
 }
